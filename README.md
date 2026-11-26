@@ -17,6 +17,11 @@ Sur la page qui s'ouvre, cliquer sur le fichier `ToolForge-Mechanical-Setup-….
 
 L'installation ne demande pas de droits administrateur. Windows uniquement.
 
+## Obtenir une licence
+
+ToolForge Mechanical est en bêta fermée : il faut un code de licence pour l'utiliser.
+Pour en demander un, écrivez à **toolforge.mechanical@gmail.com** en précisant votre métier et ce que vous aimeriez essayer.
+
 ## Mettre à jour
 
 Rien à faire à la main : au démarrage, ToolForge affiche « **Mise à jour disponible** ». Un clic pour télécharger, un clic pour redémarrer.
@@ -43,6 +48,11 @@ On the page that opens, click the `ToolForge-Mechanical-Setup-….exe` file.
 3. On first launch, enter your licence code.
 
 No administrator rights needed. Windows only.
+
+## Get a licence
+
+ToolForge Mechanical is in closed beta: a licence code is required to use it.
+To ask for one, write to **toolforge.mechanical@gmail.com** and tell us your trade and what you would like to try.
 
 ## Update
 
