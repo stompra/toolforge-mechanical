@@ -1,20 +1,51 @@
-# ToolForge CNC — téléchargements
+# ToolForge Mechanical
 
-Ce dépôt ne contient que les **installateurs Windows** de ToolForge CNC.
-Le code source est privé.
+**La boîte à outils de l'atelier, dans un seul logiciel.**
+ToolForge réunit des outils de conception (CAO) et de préparation d'usinage pour les usineurs et les dessinateurs industriels : un service rapide et complet, sans changer de logiciel.
+
+Version bêta : de nouveaux outils arrivent régulièrement.
+
+## ⬇ [Télécharger la dernière version](https://github.com/stompra/toolforge-mechanical/releases/latest)
+
+Sur la page qui s'ouvre, cliquer sur le fichier `ToolForge-Mechanical-Setup-….exe`.
 
 ## Installer
 
-1. Ouvrir **[la dernière version](https://github.com/stompra/toolforge-cnc-releases/releases/latest)**.
-2. Télécharger `ToolForge-CNC-Setup-….exe` et l'ouvrir.
-3. Si Windows affiche « Windows a protégé votre ordinateur » : **Informations complémentaires** → **Exécuter quand même**
-   (le logiciel n'est pas encore signé numériquement).
+1. Ouvrir le fichier téléchargé.
+2. Si Windows affiche « Windows a protégé votre ordinateur » : **Informations complémentaires → Exécuter quand même**.
+3. Au premier lancement, entrer votre code de licence.
 
-L'installation ne demande pas de droits administrateur.
+L'installation ne demande pas de droits administrateur. Windows uniquement.
 
 ## Mettre à jour
 
-Rien à télécharger à la main : au démarrage, ToolForge affiche **« Mise à jour disponible »** en bas à droite de l'accueil.
-Un clic pour télécharger, un clic pour redémarrer.
+Rien à faire à la main : au démarrage, ToolForge affiche « **Mise à jour disponible** ». Un clic pour télécharger, un clic pour redémarrer.
 
-Les plans ouverts dans ToolForge restent sur le poste : seules les mises à jour passent par internet.
+Ce dépôt ne contient que les installateurs. Le code source est privé.
+
+---
+
+# ToolForge Mechanical (English)
+
+**The workshop toolbox, in a single application.**
+ToolForge brings together design (CAD) and machining preparation tools for machinists and mechanical designers: fast and complete, without switching software.
+
+Beta version: new tools are added regularly.
+
+## ⬇ [Download the latest version](https://github.com/stompra/toolforge-mechanical/releases/latest)
+
+On the page that opens, click the `ToolForge-Mechanical-Setup-….exe` file.
+
+## Install
+
+1. Open the downloaded file.
+2. If Windows shows “Windows protected your PC”: **More info → Run anyway**.
+3. On first launch, enter your licence code.
+
+No administrator rights needed. Windows only.
+
+## Update
+
+Nothing to do by hand: at startup, ToolForge shows “**Update available**”. One click to download, one click to restart.
+
+This repository only holds the installers. The source code is private.
